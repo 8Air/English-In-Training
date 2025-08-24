@@ -1,0 +1,32 @@
+{
+  "russian": {
+    "dismiss": "Назад",
+    "noun": "Существительное",
+    "adjective": "Прилагательное",
+    "verb": "Глагол",
+    "adverb": "Наречие",
+    "phrase": "Фраза",
+    "wordLabel": "Слово",
+    "translationLabel": "Перевод",
+    "wordTypeLabel": "Часть речи",
+    "submitButton": "Добавить",
+    "traningButton": "Начать тренировку",
+    "nextButton": "Далее",
+    "vocabularyButton": "Показать словарь"
+  },
+  "english": {
+    "dismiss": "Back",
+    "noun": "Noun",
+    "adjective": "Adjective",
+    "verb": "Verb",
+    "adverb": "Adverb",
+    "phrase": "Phrase",
+    "wordLabel": "Word",
+    "wordTypeLabel": "Part of speech",
+    "translationLabel": "Translation",
+    "submitButton": "Add",
+    "traningButton": "Start training",
+    "nextButton": "Next",
+    "vocabularyButton": "Show vocabulary"
+  }
+}
